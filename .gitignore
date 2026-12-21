@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.DS_Store
+demo/archive/
+demo/frames/
+demo/frames_anima/
+demo/demo_weight_sweep_strip_lighthouse.jpg
+demo/demo_weight_sweep_strip_brutalist_gallery_alt.jpg

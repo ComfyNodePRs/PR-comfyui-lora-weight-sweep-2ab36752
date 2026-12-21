@@ -1,0 +1,14 @@
+[project]
+name = "comfyui-lora-weight-sweep"
+description = "LoRA loaders that render one LoRA at several strengths in a single run, with a Y/N sweep switch (off by default)."
+version = "1.0.0"
+license = { file = "LICENSE" }
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/studio-ai-atelier/comfyui-lora-weight-sweep"
+
+[tool.comfy]
+PublisherId = "studio-ai-atelier"
+DisplayName = "LoRA Weight Sweep"
+Icon = ""
