@@ -9,6 +9,6 @@ dependencies = []
 Repository = "https://github.com/studio-ai-atelier/comfyui-lora-weight-sweep"
 
 [tool.comfy]
-PublisherId = "studio-ai-atelier"
+PublisherId = "aiatelier"
 DisplayName = "LoRA Weight Sweep"
 Icon = ""
